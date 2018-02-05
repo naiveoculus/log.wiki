@@ -17,3 +17,5 @@
   - [`tw`](https://twitter.com/YadKonrad/status/960569074051723264)
 - [ ] beutel18 ⠶ [...](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46488.pdf)
   - [`tw`](https://twitter.com/Maciej_Kula/status/960567386788081665)
+- [ ] yogatama18 ⠶ [Memory Architectures in Recurrent Neural Network Language Models](https://openreview.net/forum?id=SkFqf0lAZ)
+  - [`tw`](https://twitter.com/tallinzen/status/960594290639503361)

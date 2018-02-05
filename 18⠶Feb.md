@@ -15,3 +15,4 @@
 - [ ] santacruz18 ⠶ [Neural Algebra of Classifiers](https://arxiv.org/abs/1801.08676)
   - [`src`](https://github.com/rfsantacruz/neural-algebra-classifiers)
   - [`tw`](https://twitter.com/YadKonrad/status/960569074051723264)
+- [ ] beutel18 ⠶ [...](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46488.pdf)

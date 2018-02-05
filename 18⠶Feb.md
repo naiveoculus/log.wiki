@@ -19,3 +19,6 @@
   - [`tw`](https://twitter.com/Maciej_Kula/status/960567386788081665)
 - [ ] yogatama18 ⠶ [Memory Architectures in Recurrent Neural Network Language Models](https://openreview.net/forum?id=SkFqf0lAZ)
   - [`tw`](https://twitter.com/tallinzen/status/960594290639503361)
+- [ ] tavakoli17 ⠶ [Action Branching Architectures for Deep Reinforcement Learning](https://arxiv.org/abs/1711.08946)
+  - [`src`](https://github.com/atavakol/action-branching-agents)
+  - [`tw`](https://twitter.com/arshtvk/status/960629126800592898)

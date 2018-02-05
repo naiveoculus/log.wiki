@@ -6,3 +6,5 @@
   - [`tw`](https://twitter.com/Miles_Brundage/status/960328983425568773)
 - [ ] jo17 ⠶ [Measuring the tendency of CNNs to Learn Surface Statistical Regularities](https://arxiv.org/abs/1711.11561)
   - [`tw`](https://twitter.com/huitseeker/status/960289867992305664)
+- [ ] ghorbani18 ⠶ [An Instability in Variational Inference for Topic Models](https://arxiv.org/abs/1802.00568)
+  - [`tw`](https://twitter.com/StatsPapers/status/960336226493521920)

@@ -39,6 +39,8 @@
 
 - https://twitter.com/chelseabfinn/status/960698091866284033
 - https://twitter.com/hardmaru/status/960960002876829696
+- [ ] kalinin18 ⠶ [Deep Learning in Pharmacogenomics: From Gene Regulation to Patient Stratification](https://arxiv.org/abs/1801.08570)
+  - [`tw`](https://twitter.com/GreeneScientist/status/960929725110804480) 
 
 <!--
 

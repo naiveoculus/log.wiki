@@ -33,6 +33,9 @@
   - [`vid`](https://youtube.com/watch?v=3zEYjw-cB4Y)
   - [poster](https://bayesgroup.github.io/pdf/sbp-poster.pdf)
   - [`tw`](https://mobile.twitter.com/arsashuha/status/937329526077399040)
+- [ ] rakhlin18 ⠶ [Deep Convolutional Neural Networks for Breast Cancer Histology Image Analysis](https://www.biorxiv.org/content/early/2018/02/05/259911)
+  - [`src`](https://github.com/alexander-rakhlin/ICIAR2018)
+  - [`tw`](https://twitter.com/alxndrkalinin/status/960618071521136640)
 
 <!--
 

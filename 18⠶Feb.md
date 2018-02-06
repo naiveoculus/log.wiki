@@ -22,3 +22,6 @@
 - [ ] tavakoli17 ⠶ [Action Branching Architectures for Deep Reinforcement Learning](https://arxiv.org/abs/1711.08946)
   - [`src`](https://github.com/atavakol/action-branching-agents)
   - [`tw`](https://twitter.com/arshtvk/status/960629126800592898)
+- [ ] espeholt18 ⠶ [IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures](https://arxiv.org/abs/1802.01561)
+  - [`tw`](https://twitter.com/Miles_Brundage/status/960687351730229248)
+  - [`tw`](https://twitter.com/awjuliani/status/960690215047249920)

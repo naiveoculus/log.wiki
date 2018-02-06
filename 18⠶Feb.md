@@ -28,6 +28,11 @@
 - [ ] espeholt18 ⠶ [IMPALA: Scalable Distributed Deep-RL with Importance Weighted Actor-Learner Architectures](https://arxiv.org/abs/1802.01561)
   - [`tw`](https://twitter.com/Miles_Brundage/status/960687351730229248)
   - [`tw`](https://twitter.com/awjuliani/status/960690215047249920)
+- [ ] neklyudov17 ⠶ [Structured Bayesian Pruning via Log-Normal Multiplicative Noise](http://papers.nips.cc/paper/7254-structured-bayesian-pruning-via-log-normal-multiplicative-noise)
+  - [`src`](https://github.com/necludov/group-sparsity-sbp)
+  - [`vid`](https://youtube.com/watch?v=3zEYjw-cB4Y)
+  - [poster](https://bayesgroup.github.io/pdf/sbp-poster.pdf)
+  - [`tw`](https://mobile.twitter.com/arsashuha/status/937329526077399040)
 
 <!--
 

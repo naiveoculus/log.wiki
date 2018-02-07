@@ -37,8 +37,9 @@
   - [`src`](https://github.com/alexander-rakhlin/ICIAR2018)
   - [`tw`](https://twitter.com/alxndrkalinin/status/960618071521136640)
 
-- https://twitter.com/chelseabfinn/status/960698091866284033
-- https://twitter.com/hardmaru/status/960960002876829696
+- TODO: https://twitter.com/chelseabfinn/status/960698091866284033
+- TODO: https://twitter.com/hardmaru/status/960960002876829696
+
 - [ ] kalinin18 ⠶ [Deep Learning in Pharmacogenomics: From Gene Regulation to Patient Stratification](https://arxiv.org/abs/1801.08570)
   - [`tw`](https://twitter.com/GreeneScientist/status/960929725110804480) 
 
@@ -46,6 +47,8 @@
 
 - [ ] belghazi18 ⠶ [Hierarchical Adversarially Learned Inference](https://arxiv.org/abs/1802.01071)
   - [`tw`](https://twitter.com/negar_rz/status/961284744922259457)
+
+- TODO: https://arxiv.org/abs/1801.01586
 
 <!--
 

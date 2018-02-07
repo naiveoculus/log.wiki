@@ -42,6 +42,11 @@
 - [ ] kalinin18 ⠶ [Deep Learning in Pharmacogenomics: From Gene Regulation to Patient Stratification](https://arxiv.org/abs/1801.08570)
   - [`tw`](https://twitter.com/GreeneScientist/status/960929725110804480) 
 
+## 7
+
+- [ ] belghazi18 ⠶ [Hierarchical Adversarially Learned Inference](https://arxiv.org/abs/1802.01071)
+  - [`tw`](https://twitter.com/negar_rz/status/961284744922259457)
+
 <!--
 
 - [ ] .. ⠶ [..](..)

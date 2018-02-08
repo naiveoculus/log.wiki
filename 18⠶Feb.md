@@ -15,7 +15,7 @@
 - [ ] santacruz18 ⠶ [Neural Algebra of Classifiers](https://arxiv.org/abs/1801.08676)
   - [`src`](https://github.com/rfsantacruz/neural-algebra-classifiers)
   - [`tw`](https://twitter.com/YadKonrad/status/960569074051723264)
-- [ ] beutel18 ⠶ [...](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46488.pdf)
+- [ ] beutel18 ⠶ [Latent Cross: Making Use of Context in Recurrent Recommender Systems](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/46488.pdf)
   - [`tw`](https://twitter.com/Maciej_Kula/status/960567386788081665)
 - [ ] yogatama18 ⠶ [Memory Architectures in Recurrent Neural Network Language Models](https://openreview.net/forum?id=SkFqf0lAZ)
   - [`tw`](https://twitter.com/tallinzen/status/960594290639503361)
@@ -32,14 +32,15 @@
   - [`src`](https://github.com/necludov/group-sparsity-sbp)
   - [`vid`](https://youtube.com/watch?v=3zEYjw-cB4Y)
   - [poster](https://bayesgroup.github.io/pdf/sbp-poster.pdf)
-  - [`tw`](https://mobile.twitter.com/arsashuha/status/937329526077399040)
+  - [`tw`](https://twitter.com/arsashuha/status/937329526077399040)
 - [ ] rakhlin18 ⠶ [Deep Convolutional Neural Networks for Breast Cancer Histology Image Analysis](https://www.biorxiv.org/content/early/2018/02/05/259911)
   - [`src`](https://github.com/alexander-rakhlin/ICIAR2018)
   - [`tw`](https://twitter.com/alxndrkalinin/status/960618071521136640)
-
-- TODO: https://twitter.com/chelseabfinn/status/960698091866284033
-- TODO: https://twitter.com/hardmaru/status/960960002876829696
-
+- [ ] yu18 ⠶ [One-Shot Imitation from Observing Humans via Domain-Adaptive
+  Meta-Learning](http://arxiv.org/abs/1802.01557v1)
+  - [`tw`](https://twitter.com/chelseabfinn/status/960698091866284033)
+- [ ] real18 ⠶ [Regularized Evolution for Image Classifier Architecture Search](http://arxiv.org/abs/1802.01548v2)
+  - [`tw`](https://twitter.com/hardmaru/status/960960002876829696)
 - [ ] kalinin18 ⠶ [Deep Learning in Pharmacogenomics: From Gene Regulation to Patient Stratification](https://arxiv.org/abs/1801.08570)
   - [`tw`](https://twitter.com/GreeneScientist/status/960929725110804480) 
 

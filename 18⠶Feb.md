@@ -47,18 +47,27 @@
 
 - [ ] belghazi18 ⠶ [Hierarchical Adversarially Learned Inference](https://arxiv.org/abs/1802.01071)
   - [`tw`](https://twitter.com/negar_rz/status/961284744922259457)
-
-- TODO: https://arxiv.org/abs/1801.01586
+- [ ] charte18 ⠶ [A practical tutorial on autoencoders for nonlinear feature fusion:
+  Taxonomy, models, software and guidelines](http://arxiv.org/abs/1801.01586v1)
 
 ## 8
 
-- TODO: https://twitter.com/Miles_Brundage/status/961421086704459776
-- TODO: https://twitter.com/wimlds/status/961349538349903873
+- [ ] kim18 ⠶ [Semi-Amortized Variational Autoencoders](http://arxiv.org/abs/1802.02550v1)
+  - [`tw`](https://twitter.com/Miles_Brundage/status/961421086704459776)
+- [ ] white16 ⠶ [Sampling Generative Networks](http://arxiv.org/abs/1609.04468v3)
+  - [`tw`](https://twitter.com/wimlds/status/961349538349903873)
 - TODO: https://link.springer.com/article/10.1007/s10107-006-0042-z
-- TODO: https://twitter.com/AlxEtz/status/961382298103853056
-- TODO: https://twitter.com/ToniCreswell/status/961550464058908672
-- TODO: https://arxiv.org/abs/1802.02353
-- TODO: https://arxiv.org/abs/1802.02271
+- [ ] ravenzwaaij16 ⠶ [A simple introduction to Markov Chain Monte–Carlo sampling](http://www.donvanravenzwaaij.com/Papers_files/van%20Ravenzwaaij%20et%20al,%20MCMC.pdf)
+  - [`tw`](https://twitter.com/AlxEtz/status/961382298103853056)
+- [ ] creswell18 ⠶ [Generative Adversarial Networks: An Overview](https://doi.org/10.1109/MSP.2017.2765202)
+  - [`tw`](https://twitter.com/ToniCreswell/status/961550464058908672)
+- [ ] kant18 ⠶ [Recent Advances in Neural Program Synthesis](http://arxiv.org/abs/1802.02353v1)
+- [ ] choi18 ⠶ [Universal Deep Neural Network Compression](http://arxiv.org/abs/1802.02271v1)
+- [ ] yao18 ⠶ [Yes, but Did It Work?: Evaluating Variational Inference](http://arxiv.org/abs/1802.02538v1)
+  - [`tw`](https://twitter.com/mena_gonzalo/status/961619547131400194)
+- [ ] bošnjak17 ⠶ [Programming with a Differentiable Forth Interpreter](http://proceedings.mlr.press/v70/bosnjak17a.html)
+  - [`src`](https://github.com/uclmr/d4)
+  - [`tw`](https://twitter.com/_rockt/status/961523519644471296)
 
 <!--
 

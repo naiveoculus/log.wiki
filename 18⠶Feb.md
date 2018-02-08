@@ -57,7 +57,6 @@
   - [`tw`](https://twitter.com/Miles_Brundage/status/961421086704459776)
 - [ ] white16 ⠶ [Sampling Generative Networks](http://arxiv.org/abs/1609.04468v3)
   - [`tw`](https://twitter.com/wimlds/status/961349538349903873)
-- TODO: https://link.springer.com/article/10.1007/s10107-006-0042-z
 - [ ] ravenzwaaij16 ⠶ [A simple introduction to Markov Chain Monte–Carlo sampling](http://www.donvanravenzwaaij.com/Papers_files/van%20Ravenzwaaij%20et%20al,%20MCMC.pdf)
   - [`tw`](https://twitter.com/AlxEtz/status/961382298103853056)
 - [ ] creswell18 ⠶ [Generative Adversarial Networks: An Overview](https://doi.org/10.1109/MSP.2017.2765202)

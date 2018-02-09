@@ -77,6 +77,9 @@
 - [ ] brendel17 ⠶ [Decision-Based Adversarial Attacks: Reliable Attacks Against Black-Box
   Machine Learning Models](http://arxiv.org/abs/1712.04248v1)
   - [`tw`](https://twitter.com/kchonyc/status/961642691980349440)
+- [ ] khrulkov18 ⠶ [Geometry Score: A Method For Comparing Generative Adversarial Networks](http://arxiv.org/abs/1802.02664v1)
+  - [`src`](https://github.com/geom-score/geometry-score)
+  - [`tw`](https://twitter.com/SashaVNovikov/status/961940320022941696)
 
 <!--
 

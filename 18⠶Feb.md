@@ -74,6 +74,9 @@
 
 - [ ] edwards17 ⠶ [Enslaving the Algorithm: From a ‘Right to an Explanation’ to a ‘Right to Better Decisions’?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3052831)
   - [`tw`](https://twitter.com/mikarv/status/961943283101569024)
+- [ ] brendel17 ⠶ [Decision-Based Adversarial Attacks: Reliable Attacks Against Black-Box
+  Machine Learning Models](http://arxiv.org/abs/1712.04248v1)
+  - [`tw`](https://twitter.com/kchonyc/status/961642691980349440)
 
 <!--
 

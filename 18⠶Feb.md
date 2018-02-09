@@ -70,6 +70,11 @@
   - [`tw`](https://twitter.com/_rockt/status/961523519644471296)
 - TODO: 1802.02183
 
+## 9
+
+- [ ] edwards17 ⠶ [Enslaving the Algorithm: From a ‘Right to an Explanation’ to a ‘Right to Better Decisions’?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3052831)
+  - [`tw`](https://twitter.com/mikarv/status/961943283101569024)
+
 <!--
 
 - [ ] .. ⠶ [..](..)

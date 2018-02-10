@@ -86,6 +86,8 @@
 - [ ] zhang18 ⠶ [Personalizing Dialogue Agents: I have a dog, do you have pets too?](http://arxiv.org/abs/1801.07243v1)
   - [`tw`](https://twitter.com/korymath/status/962002954176753664)
 - [ ] cheng18 ⠶ [A Survey on Acceleration of Deep Convolutional Neural Networks](http://arxiv.org/abs/1802.00939v1)
+- [ ] kondor18 ⠶ [On the Generalization of Equivariance and Convolution in Neural Networks to the Action of Compact Groups](http://ttic.uchicago.edu/~shubhendu/Papers/RK_ST_ICML2018.pdf)
+  - [`tw`](https://twitter.com/_onionesque/status/962443774067662848)
 
 <!--
 

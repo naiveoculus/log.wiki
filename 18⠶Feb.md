@@ -81,6 +81,11 @@
   - [`src`](https://github.com/geom-score/geometry-score)
   - [`tw`](https://twitter.com/SashaVNovikov/status/961940320022941696)
 
+## 10
+
+- [ ] zhang18 ⠶ [Personalizing Dialogue Agents: I have a dog, do you have pets too?](http://arxiv.org/abs/1801.07243v1)
+  - [`tw`](https://twitter.com/korymath/status/962002954176753664)
+
 <!--
 
 - [ ] .. ⠶ [..](..)

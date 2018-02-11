@@ -89,6 +89,10 @@
 - [ ] kondor18 ⠶ [On the Generalization of Equivariance and Convolution in Neural Networks to the Action of Compact Groups](http://ttic.uchicago.edu/~shubhendu/Papers/RK_ST_ICML2018.pdf)
   - [`tw`](https://twitter.com/_onionesque/status/962443774067662848)
 
+## 11
+
+- [ ] https://arxiv.org/abs/1802.02840
+
 <!--
 
 - [ ] .. ⠶ [..](..)

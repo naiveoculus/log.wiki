@@ -97,6 +97,8 @@
 - [ ] ballinger18 ⠶ [DeepHeart: Semi-Supervised Sequence Learning for Cardiovascular Risk
   Prediction](http://arxiv.org/abs/1802.02511v1)
   - [`tw`](https://twitter.com/cangermueller/status/962483125099020288)
+- [ ] mitzenmacher18 ⠶ [A Model for Learned Bloom Filters and Related Structures](http://arxiv.org/abs/1802.00884v1)
+  - [`tw`](https://twitter.com/rozovr/status/960790804884344832)
 
 <!--
 

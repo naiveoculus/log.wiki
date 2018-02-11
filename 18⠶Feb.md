@@ -91,7 +91,12 @@
 
 ## 11
 
-- [ ] https://arxiv.org/abs/1802.02840
+- [ ] li18 ⠶ [Neural Network Renormalization Group](http://arxiv.org/abs/1802.02840v1)
+- [ ] allen-zhu16 ⠶ [Katyusha: The First Direct Acceleration of Stochastic Gradient Methods](http://arxiv.org/abs/1603.05953v5)
+  - [`tw`](https://twitter.com/DeepSpiker/status/962277791172526080)
+- [ ] ballinger18 ⠶ [DeepHeart: Semi-Supervised Sequence Learning for Cardiovascular Risk
+  Prediction](http://arxiv.org/abs/1802.02511v1)
+  - [`tw`](https://twitter.com/cangermueller/status/962483125099020288)
 
 <!--
 

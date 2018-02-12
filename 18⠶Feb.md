@@ -109,7 +109,7 @@
 - https://arxiv.org/abs/1802.03116
 - https://twitter.com/Miles_Brundage/status/963028788094341120
 - https://twitter.com/jacquesdurden/status/963019501385191424
-
+- https://arxiv.org/abs/1802.03116
 <!--
 
 - [ ] .. ⠶ [..](..)

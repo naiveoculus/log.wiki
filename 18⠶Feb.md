@@ -99,6 +99,8 @@
   - [`tw`](https://twitter.com/cangermueller/status/962483125099020288)
 - [ ] mitzenmacher18 ⠶ [A Model for Learned Bloom Filters and Related Structures](http://arxiv.org/abs/1802.00884v1)
   - [`tw`](https://twitter.com/rozovr/status/960790804884344832)
+- https://arxiv.org/abs/1802.03043
+  - [`tw`](https://twitter.com/Miles_Brundage/status/962863539122778112)
 
 <!--
 

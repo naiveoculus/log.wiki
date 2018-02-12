@@ -107,6 +107,7 @@
 ## 12
 
 - https://arxiv.org/abs/1802.03116
+- https://mobile.twitter.com/Miles_Brundage/status/963028788094341120
 
 <!--
 

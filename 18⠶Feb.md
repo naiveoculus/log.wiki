@@ -128,6 +128,7 @@
 - https://twitter.com/bipr/status/963367589136052225
 - https://twitter.com/hardmaru/status/962523436441587714
 - https://twitter.com/sleepinyourhat/status/963230230264545280
+- https://twitter.com/betanalpha/status/963263982919438337
 
 <!--
 

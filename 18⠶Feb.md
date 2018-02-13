@@ -99,17 +99,24 @@
   - [`tw`](https://twitter.com/cangermueller/status/962483125099020288)
 - [ ] mitzenmacher18 ⠶ [A Model for Learned Bloom Filters and Related Structures](http://arxiv.org/abs/1802.00884v1)
   - [`tw`](https://twitter.com/rozovr/status/960790804884344832)
-- https://arxiv.org/abs/1802.03043
+- [ ] zou18 ⠶ [PoTrojan: powerful neural-level trojan designs in deep learning models](http://arxiv.org/abs/1802.03043v1)
   - [`tw`](https://twitter.com/Miles_Brundage/status/962863539122778112)
-- 1802.03268
+- [ ] pham18 ⠶ [Efficient Neural Architecture Search via Parameters Sharing](http://arxiv.org/abs/1802.03268v1)
   - [`tw`](https://twitter.com/Miles_Brundage/status/962865120182439937)
 
 ## 12
 
-- https://arxiv.org/abs/1802.03116
-- https://twitter.com/Miles_Brundage/status/963028788094341120
-- https://twitter.com/jacquesdurden/status/963019501385191424
-- https://arxiv.org/abs/1802.03116
+- [ ] chen18 ⠶ [Zero-Resource Neural Machine Translation with Multi-Agent Communication
+  Game](http://arxiv.org/abs/1802.03116v1)
+- [ ] delahunt18 ⠶ [A moth brain learns to read MNIST](https://openreview.net/forum?id=HyYuqoCUz)
+  - [`tw`](https://twitter.com/Miles_Brundage/status/963028788094341120)
+- [ ] oymak18 ⠶ [Learning Compact Neural Networks with Regularization](http://arxiv.org/abs/1802.01223v1)
+  - [`tw`](https://twitter.com/jacquesdurden/status/963019501385191424)
+- [ ] chen18 ⠶ [Zero-Resource Neural Machine Translation with Multi-Agent Communication
+  Game](http://arxiv.org/abs/1802.03116v1)
+- [ ] lei16 ⠶ [Rationalizing Neural Predictions](http://arxiv.org/abs/1606.04155v2)
+  - [`tw`](https://twitter.com/MonaJalal_/status/963188093212913665)
+
 <!--
 
 - [ ] .. ⠶ [..](..)

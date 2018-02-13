@@ -124,6 +124,8 @@
 - https://twitter.com/zacharylipton/status/963273521366433792
 - [ ] solomon15 ⠶ [Convolutional wasserstein distances](https://hal.archives-ouvertes.fr/hal-01188953/document)
 - https://twitter.com/chrisdonahuey/status/963458211863871489
+- https://twitter.com/GiorgioPatrini/status/963353322508910592
+- https://twitter.com/bipr/status/963367589136052225
 
 <!--
 

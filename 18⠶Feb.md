@@ -119,9 +119,11 @@
 
 ## 13
 
-- https://arxiv.org/abs/1802.03916
-- https://mobile.twitter.com/Miles_Brundage/status/963244384618713089
-- https://mobile.twitter.com/zacharylipton/status/963273521366433792
+- [ ] lipton18 ⠶ [Detecting and Correcting for Label Shift with Black Box Predictors](http://arxiv.org/abs/1802.03916v1)
+- https://twitter.com/Miles_Brundage/status/963244384618713089
+- https://twitter.com/zacharylipton/status/963273521366433792
+- [ ] solomon15 ⠶ [Convolutional wasserstein distances](https://hal.archives-ouvertes.fr/hal-01188953/document)
+- https://twitter.com/chrisdonahuey/status/963458211863871489
 
 <!--
 

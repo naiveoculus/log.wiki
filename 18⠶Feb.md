@@ -117,6 +117,12 @@
 - [ ] lei16 ⠶ [Rationalizing Neural Predictions](http://arxiv.org/abs/1606.04155v2)
   - [`tw`](https://twitter.com/MonaJalal_/status/963188093212913665)
 
+## 13
+
+- https://arxiv.org/abs/1802.03916
+- https://mobile.twitter.com/Miles_Brundage/status/963244384618713089
+- https://mobile.twitter.com/zacharylipton/status/963273521366433792
+
 <!--
 
 - [ ] .. ⠶ [..](..)

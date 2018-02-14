@@ -130,6 +130,7 @@
 - https://twitter.com/sleepinyourhat/status/963230230264545280
 - https://twitter.com/betanalpha/status/963263982919438337
 - https://twitter.com/pfau/status/963193536844849153
+- https://twitter.com/ItsNeuronal/status/963505389726650368
 
 <!--
 

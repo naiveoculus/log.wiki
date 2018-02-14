@@ -133,6 +133,11 @@
 - https://twitter.com/ItsNeuronal/status/963505389726650368
 - https://m.facebook.com/story.php?story_fbid=10209467127308673&id=1640456245&ref=content_filter
 - https://mobile.twitter.com/Miles_Brundage/status/963592051307802624
+
+## 14
+
+- https://mobile.twitter.com/plusepsilon/status/963621839988695040
+
 <!--
 
 - [ ] .. ⠶ [..](..)

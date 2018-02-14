@@ -141,6 +141,7 @@
 - https://mobile.twitter.com/Miles_Brundage/status/963601270434140160
 - https://mobile.twitter.com/jmtomczak/status/963722899529064448
 - https://mobile.twitter.com/SandraWachter5/status/963717976435363840
+- https://mobile.twitter.com/thomaskipf/status/963736722713477125
 
 <!--
 

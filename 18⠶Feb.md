@@ -142,6 +142,11 @@
 - https://mobile.twitter.com/jmtomczak/status/963722899529064448
 - https://mobile.twitter.com/SandraWachter5/status/963717976435363840
 - https://mobile.twitter.com/thomaskipf/status/963736722713477125
+- https://arxiv.org/abs/1802.04240v1
+  - [`tw`](https://twitter.com/YadKonrad/status/963829113797582848)
+- https://arxiv.org/abs/1611.09940
+  - [`tw`](https://twitter.com/YadKonrad/status/963829590085967872)
+- https://arxiv.org/abs/1511.04210
 
 <!--
 

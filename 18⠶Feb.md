@@ -139,6 +139,7 @@
 - https://mobile.twitter.com/plusepsilon/status/963621839988695040
 - https://mobile.twitter.com/poolio/status/963656128306515969
 - https://mobile.twitter.com/Miles_Brundage/status/963601270434140160
+- https://mobile.twitter.com/jmtomczak/status/963722899529064448
 
 <!--
 

@@ -153,6 +153,10 @@
 - https://twitter.com/DrLukeOR/status/963998932714991617
 - https://twitter.com/NataliaDiazRodr/status/963391558514036736
 - https://mobile.twitter.com/j_foerst/status/964156412933885952
+- [ ] miller17 ⠶ [Forward Thinking: Building Deep Random Forests](http://arxiv.org/abs/1705.07366v1)
+- [ ] zhou17 ⠶ [Deep Forest: Towards An Alternative to Deep Neural Networks](http://arxiv.org/abs/1702.08835v2)
+- [ ] zoran17 ⠶ [Learning Deep Nearest Neighbor Representations Using Differentiable
+  Boundary Trees](http://arxiv.org/abs/1702.08833v1)
 
 <!--
 

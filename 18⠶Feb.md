@@ -157,6 +157,16 @@
 - [ ] zhou17 ⠶ [Deep Forest: Towards An Alternative to Deep Neural Networks](http://arxiv.org/abs/1702.08835v2)
 - [ ] zoran17 ⠶ [Learning Deep Nearest Neighbor Representations Using Differentiable
   Boundary Trees](http://arxiv.org/abs/1702.08833v1)
+- https://twitter.com/gchrupala/status/963768883055419392
+- https://twitter.com/ankurhandos/status/963750664760373248
+- https://twitter.com/sleepinyourhat/status/964158789242052609
+- https://twitter.com/arnosolin/status/964078923721183232
+- https://twitter.com/thomaskipf/status/963736722713477125
+- https://twitter.com/AlexGDimakis/status/963560004908302337
+- https://twitter.com/alex_conneau/status/964148575126081536
+- https://twitter.com/danielbbennett/status/963821262534561798
+- https://twitter.com/_rockt/status/964160393546477568
+- https://twitter.com/RicoSennrich/status/964104825700003840
 
 <!--
 

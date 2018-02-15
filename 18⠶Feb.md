@@ -167,6 +167,7 @@
 - https://twitter.com/danielbbennett/status/963821262534561798
 - https://twitter.com/_rockt/status/964160393546477568
 - https://twitter.com/RicoSennrich/status/964104825700003840
+- https://twitter.com/arnosolin/status/964078923721183232
 
 <!--
 

@@ -120,19 +120,30 @@
 ## 13
 
 - [ ] lipton18 ⠶ [Detecting and Correcting for Label Shift with Black Box Predictors](http://arxiv.org/abs/1802.03916v1)
-- https://twitter.com/Miles_Brundage/status/963244384618713089
-- https://twitter.com/zacharylipton/status/963273521366433792
 - [ ] solomon15 ⠶ [Convolutional wasserstein distances](https://hal.archives-ouvertes.fr/hal-01188953/document)
-- https://twitter.com/chrisdonahuey/status/963458211863871489
-- https://twitter.com/GiorgioPatrini/status/963353322508910592
-- https://twitter.com/bipr/status/963367589136052225
-- https://twitter.com/hardmaru/status/962523436441587714
-- https://twitter.com/sleepinyourhat/status/963230230264545280
-- https://twitter.com/betanalpha/status/963263982919438337
-- https://twitter.com/pfau/status/963193536844849153
-- https://twitter.com/ItsNeuronal/status/963505389726650368
+- ?
+  - [`tw`](https://twitter.com/Miles_Brundage/status/963244384618713089)
+- ?
+  - [`tw`](https://twitter.com/zacharylipton/status/963273521366433792)
+- ?
+  - [`tw`](https://twitter.com/chrisdonahuey/status/963458211863871489)
+- ?
+  - [`tw`](https://twitter.com/GiorgioPatrini/status/963353322508910592)
+- ?
+  - [`tw`](https://twitter.com/bipr/status/963367589136052225)
+- ?
+  - [`tw`](https://twitter.com/hardmaru/status/962523436441587714)
+- ?
+  - [`tw`](https://twitter.com/sleepinyourhat/status/963230230264545280)
+- ?
+  - [`tw`](https://twitter.com/betanalpha/status/963263982919438337)
+- ?
+  - [`tw`](https://twitter.com/pfau/status/963193536844849153)
+- ?
+  - [`tw`](https://twitter.com/ItsNeuronal/status/963505389726650368)
 - https://m.facebook.com/story.php?story_fbid=10209467127308673&id=1640456245&ref=content_filter
-- https://mobile.twitter.com/Miles_Brundage/status/963592051307802624
+- ?
+  - [`tw`](https://twitter.com/Miles_Brundage/status/963592051307802624)
 
 ## 14
 

@@ -251,6 +251,10 @@
 - [ ] lorenzi18 ⠶ [Constraining the Dynamics of Deep Probabilistic Models](http://arxiv.org/abs/1802.05680v1)
 - [ ] deist18 ⠶ [Simulation assisted machine learning](http://arxiv.org/abs/1802.05688v1)
 
+## 16
+
+- https://twitter.com/gregd_nlp/status/964344559298850816
+
 <!--
 
 - [ ] .. ⠶ [..](..)

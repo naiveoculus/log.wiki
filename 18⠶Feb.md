@@ -136,15 +136,23 @@
 
 ## 14
 
-- https://mobile.twitter.com/plusepsilon/status/963621839988695040
-- https://mobile.twitter.com/poolio/status/963656128306515969
-- https://mobile.twitter.com/Miles_Brundage/status/963601270434140160
-- https://mobile.twitter.com/jmtomczak/status/963722899529064448
-- https://mobile.twitter.com/SandraWachter5/status/963717976435363840
-- https://mobile.twitter.com/thomaskipf/status/963736722713477125
-- https://arxiv.org/abs/1802.04240v1
+- ?
+  - [`tw`](https://twitter.com/plusepsilon/status/963621839988695040)
+- ?
+  - [`tw`](https://twitter.com/poolio/status/963656128306515969)
+- ?
+  - [`tw`](https://twitter.com/Miles_Brundage/status/963601270434140160)
+- ?
+  - [`tw`](https://twitter.com/jmtomczak/status/963722899529064448)
+- ?
+  - [`tw`](https://twitter.com/SandraWachter5/status/963717976435363840)
+- ?
+  - [`tw`](https://twitter.com/thomaskipf/status/963736722713477125)
+- ?
+  - [`tw`](https://arxiv.org/abs/1802.04240v1)
+- ?
   - [`tw`](https://twitter.com/YadKonrad/status/963829113797582848)
-- https://arxiv.org/abs/1611.09940
+- [ ] bello16 ⠶ [Neural Combinatorial Optimization with Reinforcement Learning](http://arxiv.org/abs/1611.09940v3)
   - [`tw`](https://twitter.com/YadKonrad/status/963829590085967872)
 - https://arxiv.org/abs/1511.04210
 
@@ -157,17 +165,80 @@
 - [ ] zhou17 ⠶ [Deep Forest: Towards An Alternative to Deep Neural Networks](http://arxiv.org/abs/1702.08835v2)
 - [ ] zoran17 ⠶ [Learning Deep Nearest Neighbor Representations Using Differentiable
   Boundary Trees](http://arxiv.org/abs/1702.08833v1)
-- https://twitter.com/gchrupala/status/963768883055419392
-- https://twitter.com/ankurhandos/status/963750664760373248
-- https://twitter.com/sleepinyourhat/status/964158789242052609
-- https://twitter.com/arnosolin/status/964078923721183232
-- https://twitter.com/thomaskipf/status/963736722713477125
-- https://twitter.com/AlexGDimakis/status/963560004908302337
-- https://twitter.com/alex_conneau/status/964148575126081536
-- https://twitter.com/danielbbennett/status/963821262534561798
-- https://twitter.com/_rockt/status/964160393546477568
-- https://twitter.com/RicoSennrich/status/964104825700003840
-- https://twitter.com/arnosolin/status/964078923721183232
+- ?
+  - [`tw`](https://twitter.com/gchrupala/status/963768883055419392)
+- ?
+  - [`tw`](https://twitter.com/ankurhandos/status/963750664760373248)
+- ?
+  - [`tw`](https://twitter.com/sleepinyourhat/status/964158789242052609)
+- ?
+  - [`tw`](https://twitter.com/arnosolin/status/964078923721183232)
+- ?
+  - [`tw`](https://twitter.com/thomaskipf/status/963736722713477125)
+- ?
+  - [`tw`](https://twitter.com/AlexGDimakis/status/963560004908302337)
+- ?
+  - [`tw`](https://twitter.com/alex_conneau/status/964148575126081536)
+- ?
+  - [`tw`](https://twitter.com/danielbbennett/status/963821262534561798)
+- ?
+  - [`tw`](https://twitter.com/_rockt/status/964160393546477568)
+- ?
+  - [`tw`](https://twitter.com/RicoSennrich/status/964104825700003840)
+- ?
+  - [`tw`](https://twitter.com/arnosolin/status/964078923721183232)
+- [ ] chen18 ⠶ [Isolating Sources of Disentanglement in Variational Autoencoders](http://arxiv.org/abs/1802.04942v1)
+  - [`tw`](https://twitter.com/DavidDuvenaud/status/964180748520558593)
+- [ ] stewart16 ⠶ [Label-Free Supervision of Neural Networks with Physics and Domain Knowledge](http://arxiv.org/abs/1609.05566v1)
+  - [`tw`](https://twitter.com/deeplearning4j/status/964236725328498688)
+- [ ] larsen15 ⠶ [Autoencoding beyond pixels using a learned similarity metric](http://arxiv.org/abs/1512.09300v2)
+- [ ] zhu16 ⠶ [Generative Visual Manipulation on the Natural Image Manifold](http://arxiv.org/abs/1609.03552v2)
+- [ ] welbl17 ⠶ [Constructing Datasets for Multi-hop Reading Comprehension Across Documents](http://arxiv.org/abs/1710.06481v1)
+  - [`tw`](https://twitter.com/Johannes_Welbl/status/937707693363613696)
+- [ ] rocktäschel17 ⠶ [End-to-End Differentiable Proving](http://arxiv.org/abs/1705.11040v2)
+  - [`src`](https://github.com/uclmr/ntp)
+- [ ] isola16 ⠶ [Image-to-Image Translation with Conditional Adversarial Networks](http://arxiv.org/abs/1611.07004v2)
+- [ ] zhang18 ⠶ [The Unreasonable Effectiveness of Deep Features as a Perceptual Metric](http://arxiv.org/abs/1801.03924v1)
+  - [`web`](https://richzhang.github.io/PerceptualSimilarity/)
+  - [`src`](https://github.com/richzhang/PerceptualSimilarity)
+  - [`tw`](https://twitter.com/CSProfKGD/status/951680078890479616)
+- [ ] zhu17 ⠶ [Toward Multimodal Image-to-Image Translation](http://arxiv.org/abs/1711.11586v2)
+  - [`web`](https://junyanz.github.io/BicycleGAN/)
+  - [`src`](https://github.com/junyanz/BicycleGAN)
+  - [`vid`](https://www.youtube.com/watch?v=JvGysD2EFhw)
+- [ ] wang18 ⠶ [Stealing Hyperparameters in Machine Learning](http://arxiv.org/abs/1802.05351v1)
+  - [`tw`](https://twitter.com/Miles_Brundage/status/964314339363651584)
+- [ ] zhang18 ⠶ [Linear-Time Algorithm for Learning Large-Scale Sparse Graphical Models](http://arxiv.org/abs/1802.04911v1)
+- [ ] shang18 ⠶ [Edge Attention-based Multi-Relational Graph Convolutional Networks](http://arxiv.org/abs/1802.04944v1)
+- [ ] hoffer18 ⠶ [On the Blindspots of Convolutional Networks](http://arxiv.org/abs/1802.05187v1)
+- [ ] rosenfeld18 ⠶ [Challenging Images For Minds and Machines](http://arxiv.org/abs/1802.04834v1)
+- [ ] houthooft18 ⠶ [Evolved Policy Gradients](http://arxiv.org/abs/1802.04821v1)
+- [ ] bagrow18 ⠶ [Crowd ideation of supervised learning problems](http://arxiv.org/abs/1802.05101v1)
+- [ ] serrà18 ⠶ [Overcoming catastrophic forgetting with hard attention to the task](http://arxiv.org/abs/1801.01423v2)
+- [ ] wang18 ⠶ [Hybrid Decision Making: When Interpretable Models Collaborate With Black-Box Models](http://arxiv.org/abs/1802.04346v1)
+- [ ] jin18 ⠶ [Junction Tree Variational Autoencoder for Molecular Graph Generation](http://arxiv.org/abs/1802.04364v1)
+- [ ] mehta18 ⠶ [Attention based Sentence Extraction from Scientific Articles using Pseudo-Labeled data](http://arxiv.org/abs/1802.04675v1)
+- [ ] friedler18 ⠶ [A comparative study of fairness-enhancing interventions in machine learning](http://arxiv.org/abs/1802.04422v1)
+- [ ] guss18 ⠶ [On Characterizing the Capacity of Neural Networks using Algebraic Topology](http://arxiv.org/abs/1802.04443v1)
+- [ ] seward18 ⠶ [First Order Generative Adversarial Networks](http://arxiv.org/abs/1802.04591v1)
+- [ ] klemm18 ⠶ [Barista - a Graphical Tool for Designing and Training Deep Neural Networks](http://arxiv.org/abs/1802.04626v1)
+- [ ] chen18 ⠶ [Tree-to-tree Neural Networks for Program Translation](http://arxiv.org/abs/1802.03691v1)
+- [ ] yun18 ⠶ [A Critical View of Global Optimality in Deep Learning](http://arxiv.org/abs/1802.03487v1)
+- [ ] dijk18 ⠶ [Modeling Dynamics with Deep Transition-Learning Networks](http://arxiv.org/abs/1802.03497v2)
+- [ ] alemi18 ⠶ [GILBO: One Metric to Measure Them All](http://arxiv.org/abs/1802.04874v1)
+- [ ] paulson17 ⠶ [Computational Logic: Its Origins and Applications](http://arxiv.org/abs/1712.04375v3)
+- [ ] abraham18 ⠶ [SAT solving techniques: a bibliography](http://arxiv.org/abs/1802.05159v1)
+- [ ] rolet18 ⠶ [Blind Source Separation with Optimal Transport Non-negative Matrix Factorization](http://arxiv.org/abs/1802.05429v1)
+- [ ] chun18 ⠶ [Convolutional Analysis Operator Learning: Acceleration, Convergence, Application, and Neural Networks](http://arxiv.org/abs/1802.05584v1)
+- [ ] mosser18 ⠶ [Conditioning of three-dimensional generative adversarial networks for pore and reservoir-scale models](http://arxiv.org/abs/1802.05622v1)
+- [ ] liu17 ⠶ [Unsupervised Image-to-Image Translation Networks](http://arxiv.org/abs/1703.00848v5)
+- [ ] qian18 ⠶ [Deep Learning Based Speech Beamforming](http://arxiv.org/abs/1802.05383v1)
+- [ ] gu18 ⠶ [Universal Neural Machine Translation for Extremely Low Resource Languages](http://arxiv.org/abs/1802.05368v1)
+- [ ] kudugunta18 ⠶ [Deep Neural Networks for Bot Detection](http://arxiv.org/abs/1802.04289v1)
+- [ ] vera18 ⠶ [The Role of Information Complexity and Randomization in Representation Learning](http://arxiv.org/abs/1802.05355v1)
+- [ ] herzig18 ⠶ [Mapping Images to Scene Graphs with Permutation-Invariant Structured Prediction](http://arxiv.org/abs/1802.05451v1)
+- [ ] lorenzi18 ⠶ [Constraining the Dynamics of Deep Probabilistic Models](http://arxiv.org/abs/1802.05680v1)
+- [ ] deist18 ⠶ [Simulation assisted machine learning](http://arxiv.org/abs/1802.05688v1)
 
 <!--
 

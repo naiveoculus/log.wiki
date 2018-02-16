@@ -249,7 +249,28 @@
 - [ ] vera18 ⠶ [The Role of Information Complexity and Randomization in Representation Learning](http://arxiv.org/abs/1802.05355v1)
 - [ ] herzig18 ⠶ [Mapping Images to Scene Graphs with Permutation-Invariant Structured Prediction](http://arxiv.org/abs/1802.05451v1)
 - [ ] lorenzi18 ⠶ [Constraining the Dynamics of Deep Probabilistic Models](http://arxiv.org/abs/1802.05680v1)
-- [ ] deist18 ⠶ [Simulation assisted machine learning](http://arxiv.org/abs/1802.05688v1)
+- [x] deist18 ⠶ [Simulation assisted machine learning](http://arxiv.org/abs/1802.05688v1)
+
+## 16
+
+- [ ] pathak17 ⠶ [Curiosity-driven Exploration by Self-supervised Prediction](http://arxiv.org/abs/1705.05363v1)
+- [ ] fouhey17 ⠶ [From Lifestyle Vlogs to Everyday Interactions](http://arxiv.org/abs/1712.02310v1)
+- [x] kim18 ⠶ [Semantic Segmentation for Line Drawing Vectorization Using Neural Networks](http://www.byungsoo.me/project/vectornet/)
+  - [`src`](https://github.com/byungsook/vectornet)
+- [x] wang16 ⠶ [Proximal Deep Structured Models](https://papers.nips.cc/paper/6073-proximal-deep-structured-models)
+- [x] schwing15 ⠶ [Fully Connected Deep Structured Networks](http://arxiv.org/abs/1503.02351v1)
+- [x] krähenbühl12 ⠶ [Efficient Inference in Fully Connected CRFs with Gaussian Edge Potentials](http://arxiv.org/abs/1210.5644v1)
+- [ ] sze17 ⠶ [Efficient Processing of Deep Neural Networks: A Tutorial and Survey](http://arxiv.org/abs/1703.09039v2)
+- [ ] reed17 ⠶ [Few-shot Autoregressive Density Estimation: Towards Learning to Learn Distributions](http://arxiv.org/abs/1710.10304v2)
+  - [`tw`](https://twitter.com/DeepSpiker/status/927468056212885504)
+- [ ] chen16 ⠶ [Learning to Learn without Gradient Descent by Gradient Descent](http://arxiv.org/abs/1611.03824v6)
+- [ ] eslami16 ⠶ [Attend, Infer, Repeat: Fast Scene Understanding with Generative Models](http://arxiv.org/abs/1603.08575v3)
+  - [`vid`](https://www.youtube.com/watch?v=4tc84kKdpY4)
+- [ ] oord16 ⠶ [Pixel Recurrent Neural Networks](http://arxiv.org/abs/1601.06759v3)
+- [ ] oord16 ⠶ [Conditional Image Generation with PixelCNN Decoders](http://arxiv.org/abs/1606.05328v2)
+- [ ] creswell18 ⠶ [Inverting The Generator Of A Generative Adversarial Network (II)](http://arxiv.org/abs/1802.05701v1)
+  - [`src`](https://github.com/ToniCreswell/InvertingGAN)
+  - [`tw`](https://twitter.com/ToniCreswell/status/964427159069605889)
 
 <!--
 

@@ -271,6 +271,8 @@
 - [ ] creswell18 ⠶ [Inverting The Generator Of A Generative Adversarial Network (II)](http://arxiv.org/abs/1802.05701v1)
   - [`src`](https://github.com/ToniCreswell/InvertingGAN)
   - [`tw`](https://twitter.com/ToniCreswell/status/964427159069605889)
+- [ ] zhu16 ⠶ [Generative Visual Manipulation on the Natural Image Manifold](http://arxiv.org/abs/1609.03552v2)
+  - [`vid`](https://www.youtube.com/watch?v=9c4z6YsBGQ0)
 
 <!--
 

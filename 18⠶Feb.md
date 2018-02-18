@@ -273,10 +273,8 @@
   - [`tw`](https://twitter.com/ToniCreswell/status/964427159069605889)
 - [ ] zhu16 ⠶ [Generative Visual Manipulation on the Natural Image Manifold](http://arxiv.org/abs/1609.03552v2)
   - [`vid`](https://www.youtube.com/watch?v=9c4z6YsBGQ0)
-
-## 16
-
-- https://twitter.com/gregd_nlp/status/964344559298850816
+- ?
+  - [`tw`](https://twitter.com/gregd_nlp/status/964344559298850816)
 
 <!--
 

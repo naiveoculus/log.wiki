@@ -291,6 +291,7 @@
 - [ ] wang17 ⠶ [Network Embedding](https://hwwang55.github.io/files/2017-talks-NE-slides.pdf)
   - [via](https://hwwang55.github.io/talks/)
 - [ ] wang17 ⠶ [GraphGAN: Graph Representation Learning with Generative Adversarial Nets](http://arxiv.org/abs/1711.08267v1)
+- [ ] perozzi14 ⠶ [DeepWalk: Online Learning of Social Representations](http://arxiv.org/abs/1403.6652v2)
 
 <!--
 

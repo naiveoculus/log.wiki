@@ -298,6 +298,9 @@
 - [ ] choromanski17 ⠶ [On Blackbox Backpropagation and Jacobian Sensing](http://papers.nips.cc/paper/7230-on-blackbox-backpropagation-and-jacobian-sensing)
 - https://arxiv.org/abs/1802.03685
 - https://arxiv.org/abs/1611.09940
+- [ ] bryson18 ⠶ [The Moral, Legal, and Economic Hazard of Anthropomorphising Robots and AI](http://conferences.au.dk/robo-philosophy-2018-at-the-university-of-vienna/keynotes/joanna-bryson/abstract-joanna-bryson/)
+  - [slides](http://www.cs.bath.ac.uk/~jjb/ftp/Bryson%20RoboPhil%20Wien%202018%20Lacuna.key.pdf)
+  - [`tw`](https://twitter.com/j2bryson/status/966052826882498560)
 
 <!--
 

@@ -288,6 +288,9 @@
 
 - [ ] elgammal18 ⠶ [The Shape of Art History in the Eyes of the Machine](http://arxiv.org/abs/1801.07729v2)
   - [`tw`](https://twitter.com/INM7_ISN/status/964537631706177536)
+- [ ] wang17 ⠶ [Network Embedding](https://hwwang55.github.io/files/2017-talks-NE-slides.pdf)
+  - [via](https://hwwang55.github.io/talks/)
+- [ ] wang17 ⠶ [GraphGAN: Graph Representation Learning with Generative Adversarial Nets](http://arxiv.org/abs/1711.08267v1)
 
 <!--
 

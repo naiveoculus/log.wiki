@@ -276,6 +276,19 @@
 - ?
   - [`tw`](https://twitter.com/gregd_nlp/status/964344559298850816)
 
+## 19
+
+- [x] ban17 ⠶ [Coloring Fibonacci-Cayley tree: An application to neural networks](http://arxiv.org/abs/1707.02227v1)
+- [x] alquraishi18 ⠶ [End-to-end differentiable learning of protein structure](https://www.biorxiv.org/content/early/2018/02/14/265231)
+- [ ] blondel17 ⠶ [Smooth and Sparse Optimal Transport](http://arxiv.org/abs/1710.06276v1)
+  - [`src`](https://github.com/mblondel/smooth-ot/)
+  - [`tw`](https://twitter.com/mblondel_ml/status/965455307739557888)
+
+## 20
+
+- [ ] elgammal18 ⠶ [The Shape of Art History in the Eyes of the Machine](http://arxiv.org/abs/1801.07729v2)
+  - [`tw`](https://twitter.com/INM7_ISN/status/964537631706177536)
+
 <!--
 
 - [ ] .. ⠶ [..](..)

@@ -295,6 +295,9 @@
 - [ ] li18 ⠶ [A Closed-form Solution to Photorealistic Image Stylization](http://arxiv.org/abs/1802.06474v1)
   - [`src`](https://github.com/nvidia/fastphotostyle)
   - [`tw`](https://twitter.com/liu_mingyu/status/965960674470871041)
+- [ ] choromanski17 ⠶ [On Blackbox Backpropagation and Jacobian Sensing](http://papers.nips.cc/paper/7230-on-blackbox-backpropagation-and-jacobian-sensing)
+- https://arxiv.org/abs/1802.03685
+- https://arxiv.org/abs/1611.09940
 
 <!--
 

@@ -295,6 +295,13 @@
 - [ ] li18 ⠶ [A Closed-form Solution to Photorealistic Image Stylization](http://arxiv.org/abs/1802.06474v1)
   - [`src`](https://github.com/nvidia/fastphotostyle)
   - [`tw`](https://twitter.com/liu_mingyu/status/965960674470871041)
+- ?
+  - [`tw`](https://twitter.com/karpathy/status/966008142940131328)
+- [ ] hasanpour18 ⠶ [Towards Principled Design of Deep Convolutional Networks: Introducing SimpNet](http://arxiv.org/abs/1802.06205v1)
+  - [`src`](https://github.com/Coderx7/SimpNet)
+  - [`src`](https://github.com/mrecos/SimpNet_Keras_R)
+  - [`tw`](https://twitter.com/Md_Harris/status/966127931318784000)
+- [ ] parisotto18 ⠶ [Global Pose Estimation with an Attention-based Recurrent Network](http://arxiv.org/abs/1802.06857v1)
 
 <!--
 

@@ -251,6 +251,14 @@
 - [ ] lorenzi18 ⠶ [Constraining the Dynamics of Deep Probabilistic Models](http://arxiv.org/abs/1802.05680v1)
 - [x] deist18 ⠶ [Simulation assisted machine learning](http://arxiv.org/abs/1802.05688v1)
 
+## 15
+
+- https://mobile.twitter.com/deworrall92/status/964193343910612993
+- https://mobile.twitter.com/natashajaques/status/964215776134746113
+- https://mobile.twitter.com/xtimv/status/964214045862694912
+- https://mobile.twitter.com/n_kahmed/status/964273125411012608
+- https://mobile.twitter.com/AljundiRahaf/status/936154160424251392
+
 ## 16
 
 - [ ] pathak17 ⠶ [Curiosity-driven Exploration by Self-supervised Prediction](http://arxiv.org/abs/1705.05363v1)
@@ -275,6 +283,27 @@
   - [`vid`](https://www.youtube.com/watch?v=9c4z6YsBGQ0)
 - ?
   - [`tw`](https://twitter.com/gregd_nlp/status/964344559298850816)
+- https://mobile.twitter.com/vijaypande/status/964590959492083712
+- http://www.ipam.ucla.edu/programs/workshops/new-deep-learning-techniques/?tab=schedule
+- https://arxiv.org/abs/1802.02678v1
+- https://mobile.twitter.com/egrefen/status/964508047409377280
+- https://mobile.twitter.com/TLesort/status/964829131383943169
+- https://mobile.twitter.com/carlcarrie/status/964482159275859968
+
+## 17
+
+- https://mobile.twitter.com/WonderMicky/status/958784782522961920
+- https://mobile.twitter.com/ChristophMolnar/status/964896329389494272
+- https://mobile.twitter.com/riashatislam/status/964695612825460737
+- https://mobile.twitter.com/jesseengel/status/964758671052890114
+- https://mobile.twitter.com/_rockt/status/964491424229142528
+- https://mobile.twitter.com/pwlporto/status/964665830909923328
+- https://mobile.twitter.com/tom_rainforth/status/964406473500446721
+- 
+
+## 18
+
+- https://mobile.twitter.com/keunwoochoi/status/965026708150767616
 
 ## 19
 
@@ -297,6 +326,38 @@
   - [`tw`](https://twitter.com/liu_mingyu/status/965960674470871041)
 - ?
   - [`tw`](https://twitter.com/karpathy/status/966008142940131328)
+- [ ] choromanski17 ⠶ [On Blackbox Backpropagation and Jacobian Sensing](http://papers.nips.cc/paper/7230-on-blackbox-backpropagation-and-jacobian-sensing)
+- https://arxiv.org/abs/1802.03685
+- https://arxiv.org/abs/1611.09940
+- [ ] bryson18 ⠶ [The Moral, Legal, and Economic Hazard of Anthropomorphising Robots and AI](http://conferences.au.dk/robo-philosophy-2018-at-the-university-of-vienna/keynotes/joanna-bryson/abstract-joanna-bryson/)
+  - [slides](http://www.cs.bath.ac.uk/~jjb/ftp/Bryson%20RoboPhil%20Wien%202018%20Lacuna.key.pdf)
+  - [`tw`](https://twitter.com/j2bryson/status/966052826882498560)
+- https://arxiv.org/abs/1802.06739
+
+## 21
+
+- [ ] lee18 ⠶ [Deterministic Non-Autoregressive Neural Sequence Modeling by Iterative Refinement](http://arxiv.org/abs/1802.06901v1)
+  - [`tw`](https://mobile.twitter.com/HrSaghir/status/966179688971370497)
+  - [`fb`](https://www.facebook.com/cho.k.hyun/posts/10209524293057781)
+- [ ] alexandari18 ⠶ [Learning to Abstain via Curve Optimization](http://arxiv.org/abs/1802.07024v1)
+  - [`tw`](https://twitter.com/anshulkundaje/status/966120705204002819)
+- [ ] parmar18 ⠶ [Image Transformer](http://arxiv.org/abs/1802.05751v2)
+  - [`tw`](https://twitter.com/nikiparmar09/status/966209979941302273)
+- https://twitter.com/zacharylipton/status/966149721164263424
+- https://twitter.com/poolio/status/966134132492328960
+- https://twitter.com/awjuliani/status/966113466900652033
+- https://twitter.com/Miles_Brundage/status/966127721360355328
+- https://twitter.com/Aaroth/status/966131177865318401
+- https://twitter.com/PatrickOmid/status/966122654653714432
+- https://twitter.com/timhwang/status/965989558126088195
+- https://twitter.com/francoisfleuret/status/965819930162749442
+- https://twitter.com/dawen_liang/status/965466510440382464
+- https://twitter.com/letranger14/status/965826922822299648
+- https://twitter.com/samim/status/965690580591357953
+- https://twitter.com/bgoncalves/status/965692742180450304
+- https://twitter.com/StatMLPapers/status/965399874085838848
+- [ ] chierichetti18 ⠶ [Fair Clustering Through Fairlets](http://arxiv.org/abs/1802.05733v1)
+- https://twitter.com/Miles_Brundage/status/965331364018118657
 - [ ] hasanpour18 ⠶ [Towards Principled Design of Deep Convolutional Networks: Introducing SimpNet](http://arxiv.org/abs/1802.06205v1)
   - [`src`](https://github.com/Coderx7/SimpNet)
   - [`src`](https://github.com/mrecos/SimpNet_Keras_R)

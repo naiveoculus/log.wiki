@@ -363,6 +363,8 @@
   - [`src`](https://github.com/mrecos/SimpNet_Keras_R)
   - [`tw`](https://twitter.com/Md_Harris/status/966127931318784000)
 - [ ] parisotto18 ⠶ [Global Pose Estimation with an Attention-based Recurrent Network](http://arxiv.org/abs/1802.06857v1)
+- ?
+  [`tw`](https://twitter.com/prfsanjeevarora/status/966385996496596997)
 
 <!--
 

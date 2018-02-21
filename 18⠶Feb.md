@@ -251,6 +251,14 @@
 - [ ] lorenzi18 ⠶ [Constraining the Dynamics of Deep Probabilistic Models](http://arxiv.org/abs/1802.05680v1)
 - [x] deist18 ⠶ [Simulation assisted machine learning](http://arxiv.org/abs/1802.05688v1)
 
+## 15
+
+- https://mobile.twitter.com/deworrall92/status/964193343910612993
+- https://mobile.twitter.com/natashajaques/status/964215776134746113
+- https://mobile.twitter.com/xtimv/status/964214045862694912
+- https://mobile.twitter.com/n_kahmed/status/964273125411012608
+- https://mobile.twitter.com/AljundiRahaf/status/936154160424251392
+
 ## 16
 
 - [ ] pathak17 ⠶ [Curiosity-driven Exploration by Self-supervised Prediction](http://arxiv.org/abs/1705.05363v1)
@@ -275,6 +283,27 @@
   - [`vid`](https://www.youtube.com/watch?v=9c4z6YsBGQ0)
 - ?
   - [`tw`](https://twitter.com/gregd_nlp/status/964344559298850816)
+- https://mobile.twitter.com/vijaypande/status/964590959492083712
+- http://www.ipam.ucla.edu/programs/workshops/new-deep-learning-techniques/?tab=schedule
+- https://arxiv.org/abs/1802.02678v1
+- https://mobile.twitter.com/egrefen/status/964508047409377280
+- https://mobile.twitter.com/TLesort/status/964829131383943169
+- https://mobile.twitter.com/carlcarrie/status/964482159275859968
+
+## 17
+
+- https://mobile.twitter.com/WonderMicky/status/958784782522961920
+- https://mobile.twitter.com/ChristophMolnar/status/964896329389494272
+- https://mobile.twitter.com/riashatislam/status/964695612825460737
+- https://mobile.twitter.com/jesseengel/status/964758671052890114
+- https://mobile.twitter.com/_rockt/status/964491424229142528
+- https://mobile.twitter.com/pwlporto/status/964665830909923328
+- https://mobile.twitter.com/tom_rainforth/status/964406473500446721
+- 
+
+## 18
+
+- https://mobile.twitter.com/keunwoochoi/status/965026708150767616
 
 ## 19
 
@@ -302,6 +331,31 @@
   - [slides](http://www.cs.bath.ac.uk/~jjb/ftp/Bryson%20RoboPhil%20Wien%202018%20Lacuna.key.pdf)
   - [`tw`](https://twitter.com/j2bryson/status/966052826882498560)
 - https://arxiv.org/abs/1802.06739
+
+## 21
+
+- https://arxiv.org/abs/1802.06901
+  - [`tw`](https://mobile.twitter.com/HrSaghir/status/966179688971370497)
+  - [`fb`](https://www.facebook.com/cho.k.hyun/posts/10209524293057781)
+- 1802.07024
+  - [`tw`](https://twitter.com/anshulkundaje/status/966120705204002819)
+- 1802.05751
+  - [`tw`](https://twitter.com/nikiparmar09/status/966209979941302273)
+- https://mobile.twitter.com/zacharylipton/status/966149721164263424
+- https://mobile.twitter.com/poolio/status/966134132492328960
+- https://mobile.twitter.com/awjuliani/status/966113466900652033
+- https://mobile.twitter.com/Miles_Brundage/status/966127721360355328
+- https://mobile.twitter.com/Aaroth/status/966131177865318401
+- https://mobile.twitter.com/PatrickOmid/status/966122654653714432
+- https://mobile.twitter.com/timhwang/status/965989558126088195
+- https://mobile.twitter.com/francoisfleuret/status/965819930162749442
+- https://mobile.twitter.com/dawen_liang/status/965466510440382464
+- https://mobile.twitter.com/letranger14/status/965826922822299648
+- https://mobile.twitter.com/samim/status/965690580591357953
+- https://mobile.twitter.com/bgoncalves/status/965692742180450304
+- https://mobile.twitter.com/StatMLPapers/status/965399874085838848
+- 1802.05733
+- https://mobile.twitter.com/Miles_Brundage/status/965331364018118657
 
 <!--
 

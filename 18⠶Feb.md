@@ -363,6 +363,10 @@
   - [`src`](https://github.com/mrecos/SimpNet_Keras_R)
   - [`tw`](https://twitter.com/Md_Harris/status/966127931318784000)
 - [ ] parisotto18 ⠶ [Global Pose Estimation with an Attention-based Recurrent Network](http://arxiv.org/abs/1802.06857v1)
+- [ ] gillen18 ⠶ [Online Learning with an Unknown Fairness Metric](http://arxiv.org/abs/1802.06936v1)
+  - [`tw`](https://twitter.com/Aaroth/status/966443887274418177)
+- [ ] fellows18 ⠶ [Fourier Policy Gradients](http://arxiv.org/abs/1802.06891v1)
+  - [`tw`](https://twitter.com/shimon8282/status/966426274976747520)
 
 <!--
 

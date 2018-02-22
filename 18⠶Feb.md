@@ -382,6 +382,11 @@
 - [ ] veniat17 ⠶ [Learning Time/Memory-Efficient Deep Architectures with Budgeted Super Networks](http://arxiv.org/abs/1706.00046v3)
   - [`tw`](https://twitter.com/LudovicDenoyer/status/966367752079462407)
 
+## 22
+
+- [ ] dumont18 ⠶ [Robustness of Rotation-Equivariant Networks to Adversarial Perturbations](http://arxiv.org/abs/1802.06627v1)
+  - [`tw`](https://twitter.com/deworrall92/status/966681362584522752)
+
 <!--
 
 - [ ] .. ⠶ [..](..)

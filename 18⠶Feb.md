@@ -369,6 +369,18 @@
   - [`tw`](https://twitter.com/Aaroth/status/966443887274418177)
 - [ ] fellows18 ⠶ [Fourier Policy Gradients](http://arxiv.org/abs/1802.06891v1)
   - [`tw`](https://twitter.com/shimon8282/status/966426274976747520)
+- [ ] lipton16 ⠶ [The Mythos of Model Interpretability](http://arxiv.org/abs/1606.03490v3)
+  - [`tw`](https://twitter.com/ExpectAPatronum/status/966337640470589440)
+- [ ] korshunova18 ⠶ [A Generative Deep Recurrent Model for Exchangeable Data](http://arxiv.org/abs/1802.07535v1)
+  - [`tw`](https://twitter.com/Miles_Brundage/status/966491037924577280)
+- [ ] kawaguchi18 ⠶ [Generalization in Machine Learning via Analytical Learning Theory](http://arxiv.org/abs/1802.07426v1)
+  - [`tw`](https://twitter.com/Miles_Brundage/status/966489723148689408)
+- [ ] rosca18 ⠶ [Distribution Matching in Variational Inference](http://arxiv.org/abs/1802.06847v1)
+  - [`tw`](https://twitter.com/shakir_za/status/966609597397168128)
+- [ ] hu18 ⠶ [Active Learning with Partial Feedback](http://arxiv.org/abs/1802.07427v1)
+  - [`tw`](https://twitter.com/zacharylipton/status/966534585814306816)
+- [ ] veniat17 ⠶ [Learning Time/Memory-Efficient Deep Architectures with Budgeted Super Networks](http://arxiv.org/abs/1706.00046v3)
+  - [`tw`](https://twitter.com/LudovicDenoyer/status/966367752079462407)
 
 <!--
 

@@ -386,6 +386,10 @@
 
 - [ ] dumont18 ⠶ [Robustness of Rotation-Equivariant Networks to Adversarial Perturbations](http://arxiv.org/abs/1802.06627v1)
   - [`tw`](https://twitter.com/deworrall92/status/966681362584522752)
+- [ ] adams18 ⠶ [Estimating the Spectral Density of Large Implicit Matrices](http://arxiv.org/abs/1802.03451v1)
+  - [`tw`](https://twitter.com/RogerGrosse/status/966729219693826048)
+- [ ] dong17 ⠶ [Scalable Log Determinants for Gaussian Process Kernel Learning](http://papers.nips.cc/paper/7212-scalable-log-determinants-for-gaussian-process-kernel-learning)
+  - [`tw`](https://twitter.com/RogerGrosse/status/966729219693826048)
 
 <!--
 

@@ -363,6 +363,7 @@
   - [`src`](https://github.com/mrecos/SimpNet_Keras_R)
   - [`tw`](https://twitter.com/Md_Harris/status/966127931318784000)
 - [ ] parisotto18 ⠶ [Global Pose Estimation with an Attention-based Recurrent Network](http://arxiv.org/abs/1802.06857v1)
+  - [`tw`](https://twitter.com/rsalakhu/status/966444509386149894)
 - ?
   [`tw`](https://twitter.com/prfsanjeevarora/status/966385996496596997)
 - [ ] gillen18 ⠶ [Online Learning with an Unknown Fairness Metric](http://arxiv.org/abs/1802.06936v1)
@@ -390,6 +391,18 @@
   - [`tw`](https://twitter.com/RogerGrosse/status/966729219693826048)
 - [ ] dong17 ⠶ [Scalable Log Determinants for Gaussian Process Kernel Learning](http://papers.nips.cc/paper/7212-scalable-log-determinants-for-gaussian-process-kernel-learning)
   - [`tw`](https://twitter.com/RogerGrosse/status/966729219693826048)
+
+## 23
+
+- [ ] gurari18 ⠶ [VizWiz Grand Challenge: Answering Visual Questions from Blind People](http://arxiv.org/abs/1802.08218v1)
+  - [`tw`](https://twitter.com/soumithchintala/status/967167280567275526)
+- [ ] jing18 ⠶ [Stroke Controllable Fast Style Transfer with Adaptive Receptive Fields](http://arxiv.org/abs/1802.07101v2)
+  - [`vid`](https://www.youtube.com/watch?v=UNG38tdMSMg)
+  - [`tw`](https://twitter.com/samim/status/967086843001999362)
+- [ ] baradel18 ⠶ [Glimpse Clouds: Human Activity Recognition from Unstructured Feature Points](http://arxiv.org/abs/1802.07898v1)
+  - [`tw`](https://twitter.com/chriswolfvision/status/967085023248740354)
+- [ ] korshunova18 ⠶ [A Generative Deep Recurrent Model for Exchangeable Data](http://arxiv.org/abs/1802.07535v1)
+  - [`tw`](https://twitter.com/iskorna/status/966992563919040514)
 
 <!--
 
